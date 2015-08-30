@@ -23,3 +23,5 @@ The editor is not yet connected to rb4s, and to indicate that, the connection in
 rb4s works best with either Google Chrome or FireFox.
 
 **Please note:** _If you are using Google Chrome, you may see warnings and error messages from the Browser. There is a bug in Chrome when interfacing to the Python webbrowser package. These messages can safely be ignored._
+
+Now let's try out a [quick test program!](https://github.com/MrYsLab/rb4s/wiki/A-Quick-Test-Program)
