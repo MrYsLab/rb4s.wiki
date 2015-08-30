@@ -4,6 +4,7 @@
 * [Uploading FirmataPlusRB](https://github.com/MrYsLab/rb4s/wiki/Uploading-FirmataPlusRB-to-the-RedBot-Controller-Board)
 * [Installing rb4s](https://github.com/MrYsLab/rb4s/wiki/Installing-rb4s)
 * [Starting rb4s](https://github.com/MrYsLab/rb4s/wiki/Starting-rb4s)
+* [A quick test program]()
 * Scratch Block Reference
   * General Guidelines
   * Connecting to the rb4s server.
