@@ -6,7 +6,7 @@
 * [Starting rb4s](https://github.com/MrYsLab/rb4s/wiki/Starting-rb4s)
 * [A quick test program](https://github.com/MrYsLab/rb4s/wiki/A-Quick-Test-Program)
 * Scratch Block Reference
-  * General Guidelines
+  * [General Guidelines](https://github.com/MrYsLab/rb4s/wiki/General-Programming-Guidlines)
   * Connecting to the rb4s server.
   * Motor Control
   * Encoder Support
