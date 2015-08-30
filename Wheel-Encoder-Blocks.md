@@ -1,2 +1,2 @@
 ![standardfirmata](https://github.com/MrYsLab/rb4s/blob/gh-pages/images/encoderBlocks.png)
-Each wheel motor has an attached encoder and as the wheel turns, it generates a continuous stream of ticks. One full wheel revolution results in 192 ticks. By using the tick counts, you can determine how far the RedBot travelled.
+Each wheel motor has an attached encoder, and as the wheel turns, it generates a continuous stream of "ticks". One full wheel revolution results in 192 ticks. By using the tick counts, you can determine how far the RedBot travelled.
