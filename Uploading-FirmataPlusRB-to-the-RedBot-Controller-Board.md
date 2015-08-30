@@ -26,3 +26,5 @@ From the Tools/Port menu, select the port for the RedBot Controller.
 Select File/Examples/FirmataPlusRB/FiramataPlusRB and upload to your RedBot Controller Board.
 
 ![standardfirmata](https://github.com/MrYsLab/rb4s/blob/gh-pages/images/firmataPlusRB.png)
+
+Next, download and install rb4s.
