@@ -1,0 +1,1 @@
+Before executing a program, the ScratchX extension must be connected to the rb4s server using this block.
