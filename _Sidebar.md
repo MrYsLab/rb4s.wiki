@@ -13,7 +13,7 @@
     * Encoder Support
     * Board LED
     * Tone
-    * Mechanical Bumpers
+    * Bumpers
     * Accelerometer
-    * Accelerometer Tap Sensor
+    * Line Followers
     * Debug Control
