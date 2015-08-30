@@ -3,4 +3,4 @@ Do you want to program and control your SparkFun RedBot from Scratch? Then you h
 
 Use the menu to the right to learn how to install and use rb4s.
 
-![standardfirmata](https://github.com/MrYsLab/rb4s/blob/gh-pages/images/blocks.png)
+![standardfirmata](https://github.com/MrYsLab/rb4s/blob/gh-pages/images/rb4sLogo.png)
