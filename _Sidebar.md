@@ -13,7 +13,7 @@
     * [Encoder Support](https://github.com/MrYsLab/rb4s/wiki/Wheel-Encoder-Blocks/_edit)
     * [Board LED](https://github.com/MrYsLab/rb4s/wiki/Board-Led)
     * [Tone](https://github.com/MrYsLab/rb4s/wiki/Tone-Block)
-    * Bumpers
+    * [Bumpers](https://github.com/MrYsLab/rb4s/wiki/Bumper-Blocks)
     * Accelerometer
     * Line Followers
     * Debug Control
