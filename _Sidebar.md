@@ -2,5 +2,4 @@
 * [Major Features](https://github.com/MrYsLab/pymata-aio/wiki/Major-Features)
 * [Pre-Installation Requirements](https://github.com/MrYsLab/pymata-aio/wiki/Pre-Installation-Requirements)
 * [Installation](https://github.com/MrYsLab/pymata-aio/wiki/Installation)
-* [Uploading StandardFirmata](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-StandardFirmata-To-Arduino)
-* [Uploading FirmataPlus](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-FirmataPlus-to-Arduino)
+* [Uploading FirmataPlusRB](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-FirmataPlus-to-Arduino)
