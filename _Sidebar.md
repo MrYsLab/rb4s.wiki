@@ -16,4 +16,4 @@
     * [Bumpers](https://github.com/MrYsLab/rb4s/wiki/Bumper-Blocks)
     * [Accelerometer](https://github.com/MrYsLab/rb4s/wiki/Accelerometer-Blocks)
     * [Line Followers](https://github.com/MrYsLab/rb4s/wiki/Line-Follower-Block)
-    * Debug Control
+    * [Debug Control](https://github.com/MrYsLab/rb4s/wiki/Debug-Block)
