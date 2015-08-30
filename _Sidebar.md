@@ -10,7 +10,7 @@
   * Programming Blocks
     * [Connecting to the rb4s server.](https://github.com/MrYsLab/rb4s/wiki/Connect-Block)
     * [Motor Control](https://github.com/MrYsLab/rb4s/wiki/Motor-Control-Blocks)
-    * Encoder Support
+    * [Encoder Support](https://github.com/MrYsLab/rb4s/wiki/Wheel-Encoder-Blocks/_edit)
     * Board LED
     * Tone
     * Bumpers
