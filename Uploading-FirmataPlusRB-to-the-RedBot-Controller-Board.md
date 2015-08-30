@@ -15,6 +15,14 @@ Open the Arduino IDE and select File/Preferences to determine your _sketchbook_ 
 
 Close the Arduino IDE and extract the libraries.zip file into the sketchbook location directory.
 
-Re-open the Arduino IDE, select File/Examples/FirmataPlusRB/FiramataPlusRB and upload to your RedBot Controller Board.
+Plug the RedBot Controller board into your computer using the USB cable.
 
-![standardfirmata](https://mryslab.github.io/pymata-aio/documentation/images/firmataplus.png)
+Re-open the Arduino IDE. Select "Arduino Uno" from the Tools/Boards/Board Manager.
+
+![standardfirmata](https://github.com/MrYsLab/rb4s/blob/gh-pages/images/uno_ide.png)
+
+From the Tools/Port menu, select the port for the RedBot Controller.
+
+Select File/Examples/FirmataPlusRB/FiramataPlusRB and upload to your RedBot Controller Board.
+
+![standardfirmata](https://github.com/MrYsLab/rb4s/blob/gh-pages/images/firmataPlusRB.png)
