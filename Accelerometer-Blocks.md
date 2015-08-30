@@ -15,5 +15,8 @@ The string values it returns are:
 * Flat
 * Tilt Up
 * Tilt Down
-* Til Left
+* Tilt Left
 * Tilt Right
+
+### When Tap Block
+This block will activate when a "Tap" is detected by the accelerometer.
