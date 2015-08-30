@@ -12,4 +12,4 @@ The right set of blocks monitors the wheel encoders for 30 ticks, and when that 
 
 If you press the button again, the entire sequence is repeated.
 
-Now it is time for you to create your own Redbot Control programs. For a detailed description of the rb4s blocks, click here.
+Now it is time for you to create your own Redbot Control program. For a detailed descriptions of the rb4s blocks, [click here]() and visit the reference pages.
