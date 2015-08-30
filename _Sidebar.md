@@ -9,7 +9,7 @@
   * [General Guidelines](https://github.com/MrYsLab/rb4s/wiki/General-Programming-Guidlines)
   * Programming Blocks
     * [Connecting to the rb4s server.](https://github.com/MrYsLab/rb4s/wiki/Connect-Block)
-    * Motor Control
+    * [Motor Control](https://github.com/MrYsLab/rb4s/wiki/Motor-Control-Blocks)
     * Encoder Support
     * Board LED
     * Tone
