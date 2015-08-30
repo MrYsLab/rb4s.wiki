@@ -14,6 +14,6 @@
     * [Board LED](https://github.com/MrYsLab/rb4s/wiki/Board-Led)
     * [Tone](https://github.com/MrYsLab/rb4s/wiki/Tone-Block)
     * [Bumpers](https://github.com/MrYsLab/rb4s/wiki/Bumper-Blocks)
-    * Accelerometer
+    * [Accelerometer](https://github.com/MrYsLab/rb4s/wiki/_new)
     * Line Followers
     * Debug Control
