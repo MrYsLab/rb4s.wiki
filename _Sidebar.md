@@ -11,7 +11,7 @@
     * [Connecting](https://github.com/MrYsLab/rb4s/wiki/Connect-Block)
     * [Motor Control](https://github.com/MrYsLab/rb4s/wiki/Motor-Control-Blocks)
     * [Encoder Support](https://github.com/MrYsLab/rb4s/wiki/Wheel-Encoder-Blocks/_edit)
-    * Board LED
+    * [Board LED](https://github.com/MrYsLab/rb4s/wiki/Board-Led)
     * Tone
     * Bumpers
     * Accelerometer
