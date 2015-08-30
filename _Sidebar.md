@@ -1,5 +1,5 @@
 * [Home](https://github.com/MrYsLab/rb4s/wiki)
 * [Pre-Installation Requirements](https://github.com/MrYsLab/rb4s/wiki/Pre-Installation-Requirements)
 * [Installing pymata_aio](https://github.com/MrYsLab/rb4s/wiki/Installing-pymata_aio)
-* [Uploading FirmataPlusRB](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-FirmataPlus-to-Arduino)
+* [Uploading FirmataPlusRB](https://github.com/MrYsLab/rb4s/wiki/Installing-FirmataPlusRB)
 * [Installing rb4s](https://github.com/MrYsLab/pymata-aio/wiki/Installation)
