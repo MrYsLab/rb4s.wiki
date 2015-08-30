@@ -1,7 +1,4 @@
 * Pre-Installation Requirements
-
-* Installation
-
+* Installing rb4s
 * Starting the Program
-
 * Block Reference
