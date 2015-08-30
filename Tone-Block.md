@@ -2,4 +2,4 @@
 
 The Tone Block allows you to play tones through the RedBot piezo buzzer.
 
-Wi
+You specify the frequency in Hz and the duration of the note in milliseconds. String a bunch of these blocks together to play a tune!
