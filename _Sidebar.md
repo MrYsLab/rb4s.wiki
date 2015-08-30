@@ -8,7 +8,7 @@
 * Scratch Block Reference
   * [General Guidelines](https://github.com/MrYsLab/rb4s/wiki/General-Programming-Guidlines)
   * Programming Blocks
-    * Connecting to the rb4s server.
+    * [Connecting to the rb4s server.](https://github.com/MrYsLab/rb4s/wiki/Connect-Block)
     * Motor Control
     * Encoder Support
     * Board LED
