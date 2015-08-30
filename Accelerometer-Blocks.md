@@ -20,3 +20,5 @@ The string values it returns are:
 
 ### When Tap Block
 This block will activate when a "Tap" is detected by the accelerometer.
+
+*NOTE: When using an XBee for wireless communication, the accelerometer is inactive.*
