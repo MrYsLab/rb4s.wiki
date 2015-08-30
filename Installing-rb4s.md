@@ -9,4 +9,4 @@ After downloading, extract all of the files in the archive to a directory of you
 
 The file, rb4s.py, is the main file for the program. Make sure that permissions are set for the file to allow you to execute it.
 
-Next, start the program.
+Next, [start the program](https://github.com/MrYsLab/rb4s/wiki/Starting-rb4s).
