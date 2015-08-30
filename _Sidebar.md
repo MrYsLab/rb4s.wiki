@@ -1,5 +1,7 @@
-Installation
+* Pre-Installation Requirements
 
-Starting the Program
+* Installation
 
-Block Reference
+* Starting the Program
+
+* Block Reference
