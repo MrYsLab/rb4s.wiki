@@ -1,1 +1,0 @@
-First, you will need to install Python 3.4.3 or newer. 
