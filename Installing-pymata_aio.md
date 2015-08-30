@@ -27,3 +27,5 @@ If you download the zip file using the _download zip_ button on https://github.c
 or
 
 `sudo python setup.py install`
+
+Next step - uploading the FirmataPlusRB sketch to the RedBot controller board.
