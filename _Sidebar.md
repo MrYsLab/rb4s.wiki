@@ -1,4 +1,6 @@
-* Pre-Installation Requirements
-* Installing rb4s
-* Starting the Program
-* Block Reference
+[Home](https://github.com/MrYsLab/pymata-aio/wiki)
+* [Major Features](https://github.com/MrYsLab/pymata-aio/wiki/Major-Features)
+* [Pre-Installation Requirements](https://github.com/MrYsLab/pymata-aio/wiki/Pre-Installation-Requirements)
+* [Installation](https://github.com/MrYsLab/pymata-aio/wiki/Installation)
+* [Uploading StandardFirmata](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-StandardFirmata-To-Arduino)
+* [Uploading FirmataPlus](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-FirmataPlus-to-Arduino)
