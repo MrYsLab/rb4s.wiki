@@ -15,5 +15,5 @@
     * [Tone](https://github.com/MrYsLab/rb4s/wiki/Tone-Block)
     * [Bumpers](https://github.com/MrYsLab/rb4s/wiki/Bumper-Blocks)
     * [Accelerometer](https://github.com/MrYsLab/rb4s/wiki/Accelerometer-Blocks)
-    * Line Followers
+    * [Line Followers](https://github.com/MrYsLab/rb4s/wiki/Line-Follower-Block)
     * Debug Control
