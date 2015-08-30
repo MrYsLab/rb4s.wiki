@@ -8,7 +8,7 @@ After clicking on the Green Flag, the connection indicator should go from Yellow
 
 Press the user button (_not the reset button!_) on the RedBot Controller Board. Both motors should briefly run and then stop. The center set of blocks monitors for the button press.
 
-The right set of blocks monitors the wheel encoders for 30 ticks, and when that is detected, both motors are stopped, the encoder counts are reset to zero.
+The right set of blocks monitors the wheel encoders for 30 ticks, and when that is detected, both motors are stopped, and the encoder counts are reset to zero.
 
 If you press the button again, the entire sequence is repeated.
 
