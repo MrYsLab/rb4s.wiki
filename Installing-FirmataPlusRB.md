@@ -1,4 +1,4 @@
-**_FirmataPlusRB_** is a custom enhanced version of StandardFirmata that is included with this distribution.
+**_FirmataPlusRB_** is a custom enhanced version of StandardFirmata that is included with the pymata_aio distribution.
 It provides support for:
 
 1. Wheel Encoder Support
