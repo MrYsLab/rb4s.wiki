@@ -1,6 +1,6 @@
 ![standardfirmata](https://github.com/MrYsLab/rb4s/blob/gh-pages/images/accelBlocks.png)
 
-### Accelerometer Report Block
+### Accelerometer Reporter Block
 
 Using the drop down lists within this block, you can monitor:
 * The X, Y or Z axes.
@@ -8,3 +8,12 @@ Using the drop down lists within this block, you can monitor:
   * Gravitation (g's)
   * Angle
   * Raw Data
+
+### Orientation Reporter Block
+This blocks the current orientation of the RedBot.
+The string values it returns are:
+* Flat
+* Tilt Up
+* Tilt Down
+* Til Left
+* Tilt Right
