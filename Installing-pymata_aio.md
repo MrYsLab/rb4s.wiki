@@ -28,4 +28,4 @@ or
 
 `sudo python setup.py install`
 
-Next step - uploading the FirmataPlusRB sketch to the RedBot controller board.
+[Next step](https://github.com/MrYsLab/rb4s/wiki/Uploading-FirmataPlusRB-to-the-RedBot-Controller-Board) - uploading the FirmataPlusRB sketch to the RedBot controller board.
