@@ -10,3 +10,5 @@ These rectangular command blocks allow you to reset the tick counts for each whe
 
 ### When Encode Count Blocks
 These "hat" blocks will continuously monitor the number of accumulated ticks for its associated wheel. When the number of ticks exceeds a user specified value, the blocks attached to this block will execute.
+
+See the ["Quick Test Program"](https://github.com/MrYsLab/rb4s/wiki/A-Quick-Test-Program) for a usage example.
