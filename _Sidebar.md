@@ -7,12 +7,13 @@
 * [A quick test program](https://github.com/MrYsLab/rb4s/wiki/A-Quick-Test-Program)
 * Scratch Block Reference
   * [General Guidelines](https://github.com/MrYsLab/rb4s/wiki/General-Programming-Guidlines)
-  * Connecting to the rb4s server.
-  * Motor Control
-  * Encoder Support
-  * Board LED
-  * Tone
-  * Mechanical Bumpers
-  * Accelerometer
-  * Accelerometer Tap Sensor
-  * Debug Control
+  * Programming Blocks
+    * Connecting to the rb4s server.
+    * Motor Control
+    * Encoder Support
+    * Board LED
+    * Tone
+    * Mechanical Bumpers
+    * Accelerometer
+    * Accelerometer Tap Sensor
+    * Debug Control
