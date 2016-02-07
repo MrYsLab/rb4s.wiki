@@ -39,4 +39,6 @@ After installation, open a command window and type: **python -V**. You should se
 * For Windows users, click on "Windows Installer"
   * You may donate if you wish, but if not, click "Just Download".
 ![](https://github.com/MrYsLab/xideco/blob/master/documentation/images/arduino_dl2.png)
-* The pymata_aio library installed on your computer. Installation instruction for pymata_aio can be found [here](https://github.com/MrYsLab/pymata-aio/wiki/Installation).
+
+# Install pymata-aio. 
+Installation instruction for pymata_aio can be found [here](https://github.com/MrYsLab/pymata-aio/wiki/Installation).
