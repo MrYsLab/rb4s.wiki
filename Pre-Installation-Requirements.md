@@ -42,3 +42,10 @@ After installation, open a command window and type: **python -V**. You should se
 
 # Install pymata-aio. 
 Installation instruction for pymata_aio can be found [here](https://github.com/MrYsLab/pymata-aio/wiki/Installation).
+
+# Install txaio and autobahn libraries
+In a command window (Linux users may need to use sudo pip3) type:
+
+pip install txaio==2.1.0
+
+pip install autobahn[asyncio]==0.10.4
